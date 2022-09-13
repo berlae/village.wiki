@@ -1,8 +1,13 @@
 1. Data download
-![image](https://user-images.githubusercontent.com/112965646/189937507-2cf91202-9f7e-448f-a684-fe1945828c89.png)
+![1](https://user-images.githubusercontent.com/112965646/189948037-6f769348-c064-40ea-a274-3fee35444fe9.png)
+
 
 2. PivotTable
-![image](https://user-images.githubusercontent.com/112965646/189940052-bb77a8fa-b857-4945-8b34-582e5407d122.png)
-![image](https://user-images.githubusercontent.com/112965646/189940140-03ff2573-a711-4264-bf03-9ae4089fa207.png)
+![2](https://user-images.githubusercontent.com/112965646/189948086-4beeaab4-6250-41f7-8146-bb7d38ba5d30.png)
+![3](https://user-images.githubusercontent.com/112965646/189948105-d39063d6-54ad-4ce1-873d-3c05df7e673b.png)
 
-3. 
+3. Load data
+
+4. Join data
+
+5. Export data
