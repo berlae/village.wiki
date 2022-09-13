@@ -15,6 +15,7 @@
 
 
 **4. Join data**
+
 ![10](https://user-images.githubusercontent.com/112965646/189967540-18ff30b1-8065-489b-ac0c-92727fdb7309.png)
 
 
