@@ -4,8 +4,8 @@
 
 
 2. PivotTable
+![8](https://user-images.githubusercontent.com/112965646/189965119-d732836a-ba56-4c36-826e-7cffd0f5f9da.png)
 
-![2](https://user-images.githubusercontent.com/112965646/189948086-4beeaab4-6250-41f7-8146-bb7d38ba5d30.png)
 ![3](https://user-images.githubusercontent.com/112965646/189948105-d39063d6-54ad-4ce1-873d-3c05df7e673b.png)
 
 
