@@ -21,3 +21,5 @@
 **5. Export data**
 ![11](https://user-images.githubusercontent.com/112965646/189970491-428f9437-1632-46b7-9198-bd56d21843d0.png)
 
+**6. Result**
+![12](https://user-images.githubusercontent.com/112965646/189971946-49cd1923-148a-4ee8-89e1-dbf64f05f301.png)
